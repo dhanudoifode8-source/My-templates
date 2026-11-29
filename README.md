@@ -10,8 +10,8 @@ What you get:
 ✅ Beige pack - my dump, my vibe
 ✅ White pack - life lately, moments
 
-Canva Links yaha ayenge (baad me)
+pinterest Links yaha ayenge (_____)
 
-Instagram: @template.factory
+Instagram: @template_factoryyy
 
-DM to buy: @template.factory
+DM to buy: @template_factoryyy
